@@ -1,0 +1,52 @@
+{
+  "bai-viet": [
+    {
+      "id": "1",
+      "title": "a title",
+      "views": 100
+    },
+    {
+      "id": "2",
+      "title": "another title",
+      "views": 200
+    }
+  ],
+  "san-pham": [
+    {
+      "id": "1",
+      "tenSanPham": "Tivi",
+      "soLuong": "99",
+      "giaTien": "1"
+    },
+    {
+      "id": "2",
+      "tenSanPham": "Tủ lạnh",
+      "soLuong": 2,
+      "giaTien": 21000
+    },
+    {
+      "id": "bt1A9nNdq0w",
+      "tenSanPham": "máy tính casio",
+      "soLuong": "0",
+      "giaTien": "9999"
+    }
+  ],
+  "dien-thoai": [
+    {
+      "id": "2",
+      "tenDienThoai": "Iphone 29 Promax",
+      "giaTien": "1"
+    },
+    {
+      "id": "3",
+      "tenDienThoai": "Xiaomi Ultra",
+      "giaTien": 900
+    },
+    {
+      "id": "azqmjCJKf98",
+      "tenDienThoai": "huawei mate 30",
+      "giaTien": "900"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

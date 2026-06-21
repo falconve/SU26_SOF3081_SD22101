@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bài 1: Tìm hiểu Bootstrap</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+  </head>
+  <body>
+    <!-- Để bắt đầu sử dụng bootstrap 
+    1. Tạo div có class container
+    => Đưa nội dung của website vào giữa màn hình (có khoảng trắng 2 bên) 
+    -->
+    <div class="container">
+      <!-- TOÀN BỘ nội dung website sẽ phải nằm ở đây  -->
+
+      <!-- Tạo 12 cột trong bootstrap -->
+      <!-- LƯU Ý: 
+       - tạo div có class row
+       - ĐỂ CHIA CỘT THÌ PHẢI CÓ row
+        -->
+      <div class="row">
+        <!-- Trong bootstrap các cột được quy định với 
+        tên class là col-<các số từ 1 tới 12>
+        VD: col-3 => chiếm 3 cột (trên tổng số 12 cột)
+            col-7 => chiếm 7 cột  (trên tổng số 12 cột)
+            => col- => màn hình bé
+            => col-md- => màn hình bình thường (màn hình vừa)
+        VD: col-md-6 => chiếm 6 cột (trên tổng số 12 cột)
+        -->
+        <div
+          class="col-3 col-md-6"
+          style="height: 400px; background-color: red"
+        >
+          Nội dung 1
+        </div>
+
+        <div
+          class="col-9 col-md-4"
+          style="height: 400px; background-color: yellow"
+        >
+          Nội dung 2
+        </div>
+      </div>
+      <!-- 
+      - Tạo mới 1 row 
+      - Chia thành 4 cột bằng nhau ở màn hình vừa
+      -->
+      <div class="row">
+        <div class="col-md-3" style="height: 200px; background-color: pink">
+          Hồng
+        </div>
+        <div class="col-md-3" style="height: 200px; background-color: purple">
+          Tím
+        </div>
+        <div class="col-md-3" style="height: 200px; background-color: blue">
+          Xanh
+        </div>
+        <div class="col-md-3" style="height: 200px; background-color: green">
+          Xanh lá
+        </div>
+      </div>
+
+      <!-- 
+      - tạo mới 1 row 
+      - Chia thành 2 cột: cột 5 và cột 7 trên màn hình vừa
+      - Chia thành 2 cột: cột 6 trên hình nhỏ
+      -->
+    </div>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>

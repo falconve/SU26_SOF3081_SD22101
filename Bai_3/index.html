@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Bài 3: Các thuộc tính của các thành phần trong bootstrap</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+  </head>
+  <body>
+    <!-- Căn giữa văn bản -->
+    <h1 class="text-center">Hello, world!</h1>
+    <!-- Căn phải văn bản -->
+    <h2 class="text-end">Xin chào thứ 5</h2>
+    <!-- Xuống dòng đổi với các văn bản dài -->
+    <p class="text-break">
+      mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm
+    </p>
+    <!-- Định dạng chữ -->
+    <!-- Viết hoa -->
+    <p class="text-uppercase">Uppercased text.</p>
+    <!-- Viết hoa các chữ cái của các từ -->
+    <p class="text-capitalize">CapiTaliZed text ok.</p>
+
+    <div class="container">
+      <div class="row">
+        <!-- Thẻ cha -->
+        <!-- Sử dụng class 
+        - 1. d-flex: =>  
+        - 2. justify-content-center => căn giữa thẻ theo chiều ngang  
+        - 3. align-items-center => căn giữa thẻ theo chiều dọc 
+        LƯU Ý 1: muống sử dụng được 2 và 3 thì phải sử dụng 1 
+        LƯU Ý 2: muốn sử dụng được 3 cái trên thì phải xác định đc 
+        THẺ CHA và THẺ CON 
+        -->
+        <div
+          class="col-md-6 d-flex justify-content-center align-items-center"
+          style="height: 250px; background-color: red"
+        >
+          <!-- Thẻ con -->
+          <p>Đây là cái hộp màu đỏ</p>
+        </div>
+      </div>
+    </div>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
